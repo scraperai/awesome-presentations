@@ -1,0 +1,11 @@
+# Local tooling — not part of the published list.
+scripts/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+__pycache__/
+*.pyc
