@@ -22,7 +22,7 @@ A deck is **not** a fit if:
 ## Submitting an entry
 
 1. Fork the repository.
-2. Generate your deck. We recommend [Sosana Studio](https://studio.sosana.art), but other tools are welcome — note which tool you used at the bottom of the entry.
+2. Generate your deck. We recommend [Sosana Studio](https://sosana.studio), but other tools are welcome — note which tool you used at the bottom of the entry.
 3. Save the first slide as a JPG (max 960 px wide, quality ~82) into `thumbnails/your-slug.jpg`. Keep it under ~200 KB.
 4. Add an entry to the relevant category in `README.md`, following the existing format:
 
