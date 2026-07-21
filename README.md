@@ -1,11 +1,11 @@
 # Awesome AI Generated Presentations [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-> A curated showcase of AI-generated slide decks built end-to-end with [Sosana Studio](https://sosana.studio) — no slides written by hand, no images sourced manually. Every deck below was produced from a single text prompt.
+> A curated showcase of AI-generated slide decks built end-to-end with [Sosana Studio](https://prezka.ai) — no slides written by hand, no images sourced manually. Every deck below was produced from a single text prompt.
 
 Each entry includes the original prompt, a first-slide thumbnail, and links to the rendered **PDF** and editable **PPTX**. Browse by category, steal a prompt, or fork your own.
 
 > [!TIP]
-> Want to generate your own? Open [sosana.studio](https://sosana.studio), paste any prompt below, and you'll have a deck in a couple of minutes.
+> Want to generate your own? Open [prezka.ai](https://prezka.ai), paste any prompt below, and you'll have a deck in a couple of minutes.
 
 ## Contents
 
@@ -280,4 +280,4 @@ PRs welcome. Generated something great? Add it to the matching category — see 
 
 ## License
 
-The list itself is released under [CC0](LICENSE) — copy it, fork it, do whatever you like with it. The individual decks are licensed by their creators; the ones in this initial seed are released by [Sosana Studio](https://sosana.studio) under CC-BY 4.0.
+The list itself is released under [CC0](LICENSE) — copy it, fork it, do whatever you like with it. The individual decks are licensed by their creators; the ones in this initial seed are released by [Sosana Studio](https://prezka.ai) under CC-BY 4.0.
